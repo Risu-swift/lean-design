@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "impeccable",
+  "name": "lean-design",
   "metadata": {
     "description": "Design fluency for AI harnesses. 1 skill, 24 commands, and curated anti-patterns for impeccable frontend design."
   },
@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "impeccable",
+      "name": "lean-design",
       "description": "Design fluency for frontend development. 1 skill with 24 commands (/impeccable polish, /impeccable audit, /impeccable critique, etc.) and curated anti-pattern detection.",
       "version": "4.13.1",
       "author": {

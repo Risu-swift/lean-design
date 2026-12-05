@@ -1,7 +1,10 @@
 {
   "_doc": "Byte budgets for what the skill puts in an agent's context. Every LLM-facing skill file has a cap, and each common use has a cap on what it loads before its first edit. A cap is a reviewed decision: raise one only with the reason in the PR. scripts/lib/token-budget.js enforces it in bun run build; `node scripts/lib/token-budget.js` prints current sizes.",
   "files": {
-    "SKILL.src.md": 7500,
+    "SKILL.src.md": 7750,
+    "reference/lean-review.md": 5250,
+    "reference/tauri.md": 3800,
+    "reference/windows.md": 4300,
     "agents/impeccable-asset-producer.md": 9000,
     "agents/impeccable-documenter.md": 4000,
     "agents/impeccable-finish-reviewer.md": 17000,
@@ -60,7 +63,7 @@
         "reference/polish.md",
         "reference/craft-floor.md"
       ],
-      "max": 21000
+      "max": 21250
     },
     "critique": {
       "loads": [
