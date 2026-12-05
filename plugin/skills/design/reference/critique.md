@@ -166,7 +166,7 @@ For each issue, tag with **P0-P3 severity** (see [Issue Severity below](#issue-s
 - **[F? · P?] What**: Name the problem clearly
 - **Why it matters**: How this hurts users or undermines goals
 - **Fix**: What to do about it (be concrete)
-- **Suggested command**: Which command could address this (from: /impeccable adapt, /impeccable animate, /impeccable audit, /impeccable bolder, /impeccable clarify, /impeccable colorize, /impeccable critique, /impeccable delight, /impeccable distill, /impeccable document, /impeccable harden, /impeccable layout, /impeccable onboard, /impeccable optimize, /impeccable overdrive, /impeccable polish, /impeccable quieter, /impeccable shape, /impeccable typeset)
+- **Suggested command**: Which command could address this (from: /lean-design:design adapt, /lean-design:design animate, /lean-design:design audit, /lean-design:design bolder, /lean-design:design clarify, /lean-design:design colorize, /lean-design:design critique, /lean-design:design delight, /lean-design:design distill, /lean-design:design document, /lean-design:design harden, /lean-design:design layout, /lean-design:design onboard, /lean-design:design optimize, /lean-design:design overdrive, /lean-design:design polish, /lean-design:design quieter, /lean-design:design shape, /lean-design:design typeset)
 
 #### Persona Red Flags
 > *Use Assessment A's persona red flags; it selected the personas from [critique-rubric.md](critique-rubric.md).*
@@ -215,7 +215,7 @@ Only when an earlier run left a snapshot: the newest `.impeccable/critique/*.md`
 
 ### Persist the Snapshot
 
-Once the report above is finalized, write it to `.impeccable/critique/` so the user can refer back, and so `/impeccable polish` can pick up the priority issues without a copy-paste.
+Once the report above is finalized, write it to `.impeccable/critique/` so the user can refer back, and so `/lean-design:design polish` can pick up the priority issues without a copy-paste.
 
 Skip this step if the Setup slug was null (vague or root-level target), and say why in one line of the close: "Not saved: critique one page, component or file to keep its history."
 
@@ -247,7 +247,7 @@ Skip this step if the Setup slug was null (vague or root-level target), and say 
 
    If this is the first run for the slug, the trend is just one score; say so: "First run for this target, no trend yet."
 
-6. **Close the run.** Go to Ask the User below and emit the questions, or the `Questions skipped: <reason>` line when the count allows it. The run is not complete until you do. Persistence is bookkeeping and cleanup is not an ending; stopping here leaves the user with a report and no way forward, and leaves `/impeccable polish` with no priorities to inherit.
+6. **Close the run.** Go to Ask the User below and emit the questions, or the `Questions skipped: <reason>` line when the count allows it. The run is not complete until you do. Persistence is bookkeeping and cleanup is not an ending; stopping here leaves the user with a report and no way forward, and leaves `/lean-design:design polish` with no priorities to inherit.
 
 This is fire-and-forget. Do not show the user the helper's JSON output; only the human-readable trend line, the written path, and the helper's Impeccable line. Failures here should not block the rest of the flow; print the error and move on.
 
@@ -288,20 +288,20 @@ List recommended commands in priority order, based on the user's answers:
 ...
 
 **Rules for recommendations**:
-- Only recommend commands from: /impeccable adapt, /impeccable animate, /impeccable audit, /impeccable bolder, /impeccable clarify, /impeccable colorize, /impeccable critique, /impeccable delight, /impeccable distill, /impeccable document, /impeccable harden, /impeccable layout, /impeccable onboard, /impeccable optimize, /impeccable overdrive, /impeccable polish, /impeccable quieter, /impeccable shape, /impeccable typeset
+- Only recommend commands from: /lean-design:design adapt, /lean-design:design animate, /lean-design:design audit, /lean-design:design bolder, /lean-design:design clarify, /lean-design:design colorize, /lean-design:design critique, /lean-design:design delight, /lean-design:design distill, /lean-design:design document, /lean-design:design harden, /lean-design:design layout, /lean-design:design onboard, /lean-design:design optimize, /lean-design:design overdrive, /lean-design:design polish, /lean-design:design quieter, /lean-design:design shape, /lean-design:design typeset
 - Order by the user's stated priorities first, then by impact
 - Each item's description should carry enough context that the command knows what to focus on
 - Map each Priority Issue to the appropriate command
 - Skip commands that would address zero issues
 - If the user chose a limited scope, only include items within that scope
 - If the user marked areas as off-limits, exclude commands that would touch those areas
-- End with `/impeccable polish` as the final step if any fixes were recommended
+- End with `/lean-design:design polish` as the final step if any fixes were recommended
 
 After presenting the summary, tell the user:
 
 > You can ask me to run these one at a time, all at once, or in any order you prefer.
 >
-> Re-run `/impeccable critique` after fixes to see your score improve.
+> Re-run `/lean-design:design critique` after fixes to see your score improve.
 
 ---
 

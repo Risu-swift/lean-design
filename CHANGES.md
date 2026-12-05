@@ -15,12 +15,20 @@ Fork point: upstream `main` at `fd00b34ef`.
 ## Edited upstream files (kept small so upstream merges stay clean)
 
 - `skill/SKILL.src.md`: one block between `lean-design:begin` and `lean-design:end` markers, after the Setup steps. It reads `.lean/design/rules.md` and `~/.lean/design/house.md` first, and routes `review` / `lean`, Windows and Tauri targets to the new references.
-- `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `plugin/.claude-plugin/plugin.json`: plugin and marketplace renamed to `lean-design`, description and owner fields updated. Author credit to Paul Bakaus is kept.
+- `plugin/skills/design/` (generated, renamed by the post-build script) and `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `plugin/.claude-plugin/plugin.json`: plugin and marketplace renamed to `lean-design`, description and owner fields updated. Author credit to Paul Bakaus is kept.
 
-## Not changed on purpose
+## Skill name: /lean-design:design
 
-- The skill's internal name stays `impeccable`, so the command is `/lean-design:impeccable` when installed as a plugin. Renaming it touches the generated provider copies, the engine launcher and tests, and would make every upstream merge conflict.
-- The launcher and engine binary are untouched. The generated provider copies and `plugin/skills/impeccable/` are refreshed by upstream's release build only (see `CLAUDE.md`), not hand-edited here. Until `bun run build:release` is run on a release branch, the plugin copy does not contain the additions above.
+- The skill source in `skill/` keeps upstream's name (`impeccable`), so upstream merges stay clean.
+- `scripts/lean-design-postbuild.mjs` (new) renames the generated Claude Code plugin copy afterwards. It moves `plugin/skills/impeccable/` to `plugin/skills/design/`, sets `name: design`, rewrites `skills/impeccable/` paths in hooks, agents and references, and turns `/impeccable <cmd>` into `/lean-design:design <cmd>`. It is idempotent.
+- Rebuild the plugin copy after a change or an upstream merge:
+
+  ```
+  bun run build:skills:release   # upstream build; then revert provider dirs other than plugin/
+  node scripts/lean-design-postbuild.mjs
+  ```
+
+- The launcher (`scripts/impeccable`) and engine binary are untouched. Engine verbs that look for `skills/impeccable` inside `~/.claude` (for example `hooks on` without a project skill) won't find the renamed plugin copy; the plugin's own hooks use the new path.
 
 ## Merging upstream
 

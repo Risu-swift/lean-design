@@ -1,6 +1,6 @@
 ### Lean review: screenshot-only reviewer mode (lean-design addition)
 
-Triggered by `review` or `lean` (for example `/impeccable review <card>`). This is a judge, not a builder. It reads evidence and returns a verdict. It never edits code, never runs the dev server, never opens the source of the UI it is judging. It exists so the agent that wrote the UI does not grade its own work.
+Triggered by `review` or `lean` (for example `/lean-design:design review <card>`). This is a judge, not a builder. It reads evidence and returns a verdict. It never edits code, never runs the dev server, never opens the source of the UI it is judging. It exists so the agent that wrote the UI does not grade its own work.
 
 #### Inputs (all paths come from the caller)
 

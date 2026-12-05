@@ -102,7 +102,7 @@ For each issue, document:
 - **Impact**: How it affects users
 - **Guideline**: The HIG / Material rule it violates (if applicable)
 - **Recommendation**: How to fix it
-- **Suggested command**: Which command to use (prefer: /impeccable adapt, /impeccable animate, /impeccable audit, /impeccable bolder, /impeccable clarify, /impeccable colorize, /impeccable critique, /impeccable delight, /impeccable distill, /impeccable document, /impeccable harden, /impeccable layout, /impeccable onboard, /impeccable optimize, /impeccable overdrive, /impeccable polish, /impeccable quieter, /impeccable shape, /impeccable typeset)
+- **Suggested command**: Which command to use (prefer: /lean-design:design adapt, /lean-design:design animate, /lean-design:design audit, /lean-design:design bolder, /lean-design:design clarify, /lean-design:design colorize, /lean-design:design critique, /lean-design:design delight, /lean-design:design distill, /lean-design:design document, /lean-design:design harden, /lean-design:design layout, /lean-design:design onboard, /lean-design:design optimize, /lean-design:design overdrive, /lean-design:design polish, /lean-design:design quieter, /lean-design:design shape, /lean-design:design typeset)
 
 ### Patterns & Systemic Issues
 
@@ -121,13 +121,13 @@ List recommended commands in priority order (P0 first, then P1, then P2):
 1. **[P?] `/command-name`**: Brief description (specific context from audit findings)
 2. **[P?] `/command-name`**: Brief description (specific context)
 
-**Rules**: Only recommend commands from: /impeccable adapt, /impeccable animate, /impeccable audit, /impeccable bolder, /impeccable clarify, /impeccable colorize, /impeccable critique, /impeccable delight, /impeccable distill, /impeccable document, /impeccable harden, /impeccable layout, /impeccable onboard, /impeccable optimize, /impeccable overdrive, /impeccable polish, /impeccable quieter, /impeccable shape, /impeccable typeset. Map findings to the most appropriate command. End with `/impeccable polish` as the final step if any fixes were recommended.
+**Rules**: Only recommend commands from: /lean-design:design adapt, /lean-design:design animate, /lean-design:design audit, /lean-design:design bolder, /lean-design:design clarify, /lean-design:design colorize, /lean-design:design critique, /lean-design:design delight, /lean-design:design distill, /lean-design:design document, /lean-design:design harden, /lean-design:design layout, /lean-design:design onboard, /lean-design:design optimize, /lean-design:design overdrive, /lean-design:design polish, /lean-design:design quieter, /lean-design:design shape, /lean-design:design typeset. Map findings to the most appropriate command. End with `/lean-design:design polish` as the final step if any fixes were recommended.
 
 After presenting the summary, tell the user:
 
 > You can ask me to run these one at a time, all at once, or in any order you prefer.
 >
-> Re-run `/impeccable audit` after fixes to see your score improve.
+> Re-run `/lean-design:design audit` after fixes to see your score improve.
 
 Keep P3s few: a long tail of minor issues buries the ones that matter.
 
