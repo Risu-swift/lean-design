@@ -4,6 +4,9 @@ lean-design is a fork of [pbakaus/impeccable](https://github.com/pbakaus/impecca
 
 Fork point: upstream `main` at `fd00b34ef`.
 
+Upstream releases taken since then:
+- 4.13.2 (tag `skill-v4.13.2`, 2026-12-07): engine 0.1.35 → 0.1.36. We applied only its skill and plugin changes (VERSION, engine checksums and version fields). The tag sits on a release branch, and merging it whole conflicts with `main`'s crate code we don't ship.
+
 ## New files (no upstream equivalent)
 
 - `skill/reference/windows.md`: WinUI / WPF / Fluent conventions, DPI, title bar, keyboard focus.

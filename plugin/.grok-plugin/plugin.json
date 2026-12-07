@@ -1,6 +1,6 @@
 {
   "name": "lean-design",
-  "version": "4.13.1",
+  "version": "4.13.2",
   "description": "Design fluency for frontend development. 1 skill with 24 commands (/lean-design:design polish, /lean-design:design audit, /lean-design:design critique, etc.) and curated anti-pattern detection.",
   "author": {
     "name": "Paul Bakaus",
